@@ -1,0 +1,28 @@
+
+JSON
+
+[
+  {
+    "id": "nebula-overlay",
+    "name": "Nebula Overlay HUD",
+    "author": "Nebula",
+    "description": "Lightweight HUD overlay (FPS, CPS, coords, minimap, cosmetics) – Fabric mod. Toggle per instance.",
+    "mcVersions": ["1.20.1","1.20.4","1.19.4","1.18.2","any"],
+    "loader": "fabric",
+    "version": "1.0.0",
+    "sha256": "",
+    "downloadUrl": "https://github.com/YOUR_GITHUB/NebulaLauncher/releases/download/v1.0.0/nebula-overlay-fabric-1.0.0.jar"
+  },
+  {
+    "id": "example-modrinth",
+    "name": "Example (Modrinth)",
+    "author": "Example",
+    "description": "Demonstration entry pointing to Modrinth; enable Modrinth API in settings to resolve.",
+    "mcVersions": ["1.20.4"],
+    "loader": "fabric",
+    "version": "0.0.1",
+    "sha256": "",
+    "downloadUrl": "https://api.modrinth.com/v2/project/sodium/version/latest" 
+  }
+]
+Module: injector-overlay (experimental Java Agent)

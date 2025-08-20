@@ -1,0 +1,27 @@
+
+CSS
+
+.root {
+  -fx-base: #0d1117;
+  -fx-background-color: #0d1117;
+  -fx-text-fill: #d0e0ff;
+}
+.sidebar {
+  -fx-background-color: #0b0f14;
+}
+.sidebar .button {
+  -fx-background-color: #151a23;
+  -fx-text-fill: #7ee7ff;
+}
+.sidebar .button:hover {
+  -fx-background-color: #1d2430;
+}
+.neon {
+  -fx-text-fill: #7ee7ff;
+  -fx-effect: dropshadow(gaussian, rgba(0,255,255,0.5), 15, 0.5, 0, 0);
+}
+.launch-button {
+  -fx-background-color: linear-gradient(#00ffc6, #00a1ff);
+  -fx-text-fill: black;
+  -fx-font-weight: bold;
+}

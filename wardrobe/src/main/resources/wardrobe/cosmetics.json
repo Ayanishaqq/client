@@ -1,0 +1,9 @@
+
+JSON
+
+[
+  {"id":"cape_nebula","name":"Nebula Cape","type":"cape","texture":"nebula/textures/ui/example_cosmetic.png","equipped":false},
+  {"id":"wings_ion","name":"Ion Wings","type":"wings","texture":"nebula/textures/ui/example_cosmetic.png","equipped":false},
+  {"id":"hat_starlit","name":"Starlit Hat","type":"hat","texture":"nebula/textures/ui/example_cosmetic.png","equipped":false}
+]
+Module: optimizer

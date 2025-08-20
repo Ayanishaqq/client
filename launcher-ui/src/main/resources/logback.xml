@@ -1,0 +1,19 @@
+
+XML
+
+<configuration>
+  <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+    <encoder>
+      <pattern>%d{HH:mm:ss.SSS} %-5level %logger{36} - %msg%n</pattern>
+    </encoder>
+  </appender>
+  <logger name="com.nebula" level="INFO"/>
+  <root level="INFO">
+    <appender-ref ref="STDOUT"/>
+  </root>
+</configuration>
+launcher-ui/src/main/resources/icons/nebula_logo.svg
+
+XML
+
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128"><rect width="100%" height="100%" fill="#0b0f14"/><circle cx="64" cy="64" r="40" fill="#00ffc6"/><circle cx="64" cy="64" r="24" fill="#0b0f14"/><text x="64" y="70" text-anchor="middle" font-size="18" fill="#00ffc6">N</text></svg>

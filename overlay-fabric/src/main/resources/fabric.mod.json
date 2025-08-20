@@ -1,0 +1,20 @@
+
+JSON
+
+{
+  "schemaVersion": 1,
+  "id": "nebula-overlay",
+  "version": "${version}",
+  "name": "Nebula Overlay",
+  "description": "HUD overlays (FPS, CPS, keystrokes, potion timers, coords, armor durability, minimap) with drag-and-resize. Cosmetic rendering client-side only.",
+  "authors": ["Nebula"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.nebula.overlay.fabric.NebulaOverlayMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric": "*"
+  }
+}
